@@ -19,7 +19,6 @@ Computer Science professional focused on AI, machine learning, Generative AI, Py
 - **Beaconhouse National University (BNU)** — Academic Teaching | 2012–2020
 
 ## Education
-- **MPhil, Computer Science** — Hajvery University, 2016
 - **MCS** — Virtual University of Pakistan, 2010–2013
 
 ## Skills
