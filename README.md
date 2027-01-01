@@ -1,5 +1,5 @@
 ## Adnan Majeed
-**Senior Lecturer/Professor | Data Scientist | Software Developer**  
+**Lecturer| Data Scientist | Software Developer**  
 Lahore, Pakistan
 
 [LinkedIn](https://www.linkedin.com/in/adnan-majeed-55bb2b18/) · [GitHub](https://github.com/adnanmajeed82) · [Google Scholar](https://scholar.google.com/citations?user=KprstfQAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-9625-3648) ·                         <a href="mailto:adnanmajeed82@gmail.com?subject=Contact%20Inquiry" target="_blank">
@@ -14,7 +14,7 @@ Computer Science professional focused on AI, machine learning, Generative AI, Py
 
 ## Experience
 - **Minhaj University Lahore** — Lecturer, Computer Science | Mar 2026–Oct 2026
-- **Lahore Leads University** — Lecturer, Computer Science  | 2023–2025
+- **Lahore Leads University** — Junior Lecturer, Computer Science  | 2023–2025
 - **Hunar Foundation** — Technical Training | 2022–2023
 - **Beaconhouse National University (BNU)** — Academic Teaching | 2012–2020
 
